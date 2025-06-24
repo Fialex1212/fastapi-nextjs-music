@@ -15,7 +15,7 @@ const Header = () => {
     <div className="container flex justify-center items-center gap-6 h-[50px] font-medium">
       <Link href="/home">Logo</Link>
       <Link href="/home">Home</Link>
-      <Link href="/library">Library</Link>
+      <Link href="/you/library">Library</Link>
       <SearchBar />
       <div className="">
         {user ? (
